@@ -1,0 +1,5 @@
+.theos/
+packages/
+toolchain/
+lib/
+.DS_Store

@@ -1,0 +1,6 @@
+#!/bin/sh
+
+touch /var/mobile/Library/Preferences/com.t0nchi7.olddockenabler.showalert
+chown mobile:mobile /var/mobile/Library/Preferences/com.t0nchi7.olddockenabler.showalert
+
+exit 0
