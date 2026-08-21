@@ -1,6 +1,6 @@
 Package: com.t0nchi7.olddockenabler
 Name: OldDockEnabler
-Version: 0.2.0
+Version: 1.0.0
 Architecture: iphoneos-arm
 Description: Enables the SBUseOldDock hidden key on iOS 2-3.
 Maintainer: t0nchi7
