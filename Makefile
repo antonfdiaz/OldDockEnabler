@@ -1,4 +1,4 @@
-PREFIX := /Users/anton/nolabels/toolchain/usr/bin/
+PREFIX := $(CURDIR)/toolchain/usr/bin/
 
 TARGET := iphone:clang:3.0:3.0
 INSTALL_TARGET_PROCESSES = SpringBoard
